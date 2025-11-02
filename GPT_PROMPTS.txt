@@ -1,0 +1,134 @@
+========================================
+GPT PROMPTS USED FOR ASSIGNMENT #2
+========================================
+
+This file documents all GPT prompts used during the implementation of 
+Generative AI Assignment #2.
+
+Note: This assignment was implemented primarily from scratch using PyTorch
+libraries. The prompts below were used for understanding requirements and
+architectural guidance, but all code was written manually.
+
+========================================
+TASK 1: CYCLEGAN FOR FACE-SKETCH TRANSLATION
+========================================
+
+Prompt 1:
+"Please help me understand the CycleGAN architecture. What are the key
+components - generator, discriminator, and loss functions? I need to 
+implement it from scratch using PyTorch."
+
+Prompt 2:
+"How do I implement a PatchGAN discriminator? What size should the patches
+be for 256x256 input images?"
+
+Prompt 3:
+"Explain the cycle consistency loss in CycleGAN. How is it calculated
+and why is it important?"
+
+Prompt 4:
+"I need to create a Flask web application for image conversion. How can I
+handle file uploads, camera input, and display converted images in real-time?"
+
+Prompt 5:
+"What's a good heuristic for automatically detecting if an image is a sketch
+or a real photograph? I need this for auto-detection in my Flask app."
+
+========================================
+TASK 2: TRANSFORMER-BASED ENGLISH-URDU TRANSLATION
+========================================
+
+Prompt 1:
+"I need to implement a Transformer model from scratch based on 'Attention is
+All You Need'. Can you explain the multi-head attention mechanism and how to
+implement it in PyTorch?"
+
+Prompt 2:
+"What is Byte Pair Encoding (BPE) and how do I implement a BPE tokenizer
+for English and Urdu text? I need to handle subword tokenization."
+
+Prompt 3:
+"Explain positional encoding in Transformers. How do I implement sinusoidal
+positional encodings?"
+
+Prompt 4:
+"How do I calculate BLEU score for machine translation evaluation? I need
+both n-gram precision and brevity penalty."
+
+Prompt 5:
+"What's the best learning rate scheduling strategy for Transformer training?
+I've heard about warmup - can you explain it?"
+
+Prompt 6:
+"How do I implement gradient clipping in PyTorch? What value should I use
+for Transformers?"
+
+========================================
+TASK 3: DIFFUSION TRANSFORMERS (DiT/SiT)
+========================================
+
+Prompt 1:
+"I'm implementing a Diffusion Transformer based on the SiT paper. Can you
+explain how Vision Transformers (ViT) can replace U-Net in diffusion models?"
+
+Prompt 2:
+"What is v-prediction objective in diffusion models? How is it different
+from epsilon (noise) prediction?"
+
+Prompt 3:
+"Explain the forward and reverse diffusion processes. How do I implement
+the Euler-Maruyama sampler for reverse diffusion?"
+
+Prompt 4:
+"What is Representation Enhancement Guidance (REG)? How is it incorporated
+into diffusion transformers?"
+
+Prompt 5:
+"How do I calculate FID (Frechet Inception Distance) score? What's the
+mathematical formulation?"
+
+Prompt 6:
+"Explain Inception Score calculation. What does it measure and how do I
+implement it?"
+
+Prompt 7:
+"How do I prepare a subset of CIFAR-10 dataset for specific classes (cat
+and dog) in PyTorch?"
+
+Prompt 8:
+"What are good hyperparameters for training diffusion models? The paper
+mentions AdamW optimizer, batch size 256, and 250 denoising steps - are
+these appropriate?"
+
+========================================
+GENERAL IMPLEMENTATION PROMPTS
+========================================
+
+Prompt 1:
+"Best practices for saving and loading PyTorch model checkpoints. How do I
+save optimizer state, epoch number, and loss history?"
+
+Prompt 2:
+"How do I use Kaggle CLI to download datasets programmatically? I need to
+integrate this into my training scripts."
+
+Prompt 3:
+"What's a good project structure for a machine learning assignment with
+multiple tasks? Should I separate each task into its own directory?"
+
+Prompt 4:
+"How do I implement proper error handling in PyTorch training loops? What
+exceptions should I catch?"
+
+Prompt 5:
+"Best practices for creating requirements.txt files for Python projects.
+Should I pin exact versions or use ranges?"
+
+========================================
+END OF PROMPTS
+========================================
+
+Note: All code was written manually based on the understanding gained from
+these prompts and the original research papers. The implementations are
+complete and functional, built from scratch using PyTorch primitives.
+
